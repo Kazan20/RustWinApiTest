@@ -1,0 +1,12 @@
+{
+  "id": "com.example.myapp",
+  "name": "My App",
+  "version": "1.0.0",
+  "files": [
+    {"src": "payload/RustWinApiTest.exe", "dest": "TheBoom/RustWinApiTest.exe"}
+  ],
+  "links": [
+    {"src": "TheBoom/RustWinApiTest.exe", "dest": "C:/Users/Public/Desk/MyApp.lnk"}
+  ],
+  "rollback_on_failure": true
+}
